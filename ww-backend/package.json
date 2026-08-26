@@ -1,0 +1,24 @@
+{
+  "name": "ww-backend",
+  "version": "1.0.0",
+  "description": "WackyWords server",
+  "homepage": "https://github.com/CARI-L/WackyWords#readme",
+  "bugs": {
+    "url": "https://github.com/CARI-L/WackyWords/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CARI-L/WackyWords.git"
+  },
+  "license": "ISC",
+  "author": "CariDev",
+  "type": "commonjs",
+  "main": "ww-server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mongoose": "^9.9.4"
+  }
+}
