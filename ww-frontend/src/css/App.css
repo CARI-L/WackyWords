@@ -1,0 +1,37 @@
+header {
+  text-align: left;
+  margin-left: 2.5vw;
+}
+
+.home { 
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  place-items: center;
+  flex-grow: 1;
+}
+
+.nav div {
+  width: 50%;
+  height: fit-content;
+}
+
+/* make these big, like REALLY big */
+/* also make them responsive, so they shrink on smaller screens */
+/* also also make the look more colourful and fun for a web game */
+
+button.read, button.write {
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  border: 1px solid var(--border);
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--heading);
+  font-size: 5rem;
+  cursor: pointer;
+}
