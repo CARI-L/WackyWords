@@ -19,6 +19,13 @@
   --writing: Schoolbell, system-ui, 'Segoe UI', Roboto, sans-serif;
   --mono: ui-monospace, Consolas, monospace;
 
+  --pronoun: #8b004b;
+  --noun: #fc60a8;
+  --adjective: #f5de0a;
+  --adverb: #75d194;
+  --verb: #32cbff;
+  --submit: linear-gradient(180deg, var(--noun), var(--adjective), var(--verb));
+
   font: 18px/145% var(--sans);
   letter-spacing: 0.18px;
   color-scheme: light dark;

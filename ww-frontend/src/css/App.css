@@ -30,9 +30,9 @@ header {
 button.play, button.create {
   padding: 0.5rem 3rem;
   border-radius: 3rem;
-  border: 1px solid;
-  background-color: #2d2d2f;
-  color: #fcf7ff;
+  border: 1px solid var(--text);
+  background: var(--text);
+  color: var(--bg);
   font-family: var(--heading);
   font-size: 5rem;
   cursor: pointer;
@@ -42,8 +42,4 @@ button.play, button.create {
     border-radius: 2rem;
   }
 
-  @media (prefers-color-scheme: dark) {
-    background-color: #fcf7ff;
-    color: #2d2d2f;
-  }
 }
