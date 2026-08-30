@@ -6,13 +6,13 @@ function Home() {
 
       <div className="nav">
         <div>
-            <button className="read" onClick={() => window.location.href = '/read'}>
-            READ
+            <button className="play" onClick={() => window.location.href = '/play'}>
+            PLAY
             </button>
         </div>
         <div>
-            <button className="write" onClick={() => window.location.href = '/write'}>
-            WRITE
+            <button className="create" onClick={() => window.location.href = '/create'}>
+            CREATE
             </button>
         </div>
       </div>

@@ -1,6 +1,12 @@
 header {
   text-align: left;
   margin-left: 2.5vw;
+
+  @media (max-width: 1024px) {
+    text-align: center;
+    margin-left: 0;
+    margin-bottom: 2rem;
+  }
 }
 
 .home { 
@@ -21,17 +27,23 @@ header {
   height: fit-content;
 }
 
-/* make these big, like REALLY big */
-/* also make them responsive, so they shrink on smaller screens */
-/* also also make the look more colourful and fun for a web game */
-
-button.read, button.write {
-  padding: 0.5rem 1rem;
-  border-radius: 4px;
-  border: 1px solid var(--border);
-  background-color: var(--bg);
-  color: var(--text);
+button.play, button.create {
+  padding: 0.5rem 3rem;
+  border-radius: 3rem;
+  border: 1px solid;
+  background-color: #2d2d2f;
+  color: #fcf7ff;
   font-family: var(--heading);
   font-size: 5rem;
   cursor: pointer;
+
+  @media (max-width: 1024px) {
+    font-size: 3rem;
+    border-radius: 2rem;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    background-color: #fcf7ff;
+    color: #2d2d2f;
+  }
 }
