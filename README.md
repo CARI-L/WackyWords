@@ -16,5 +16,5 @@ npm run dev
 ```
 cd ww-backend
 npm install
-npm start
+npm main
 ```

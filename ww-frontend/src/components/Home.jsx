@@ -11,8 +11,8 @@ function Home() {
             </button>
         </div>
         <div>
-            <button className="create" onClick={() => window.location.href = '/create'}>
-            CREATE
+            <button className="make" onClick={() => window.location.href = '/make'}>
+            MAKE
             </button>
         </div>
       </div>

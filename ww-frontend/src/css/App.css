@@ -15,6 +15,10 @@ header {
   flex-grow: 1;
 }
 
+form {
+  text-align: left;
+}
+
 .nav {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -27,7 +31,7 @@ header {
   height: fit-content;
 }
 
-button.play, button.create {
+button.play, button.make, input.submit, input[type="file"]::file-selector-button {
   padding: 0.5rem 3rem;
   border-radius: 3rem;
   border: 1px solid var(--text);
@@ -42,4 +46,22 @@ button.play, button.create {
     border-radius: 2rem;
   }
 
+}
+
+input.submit, input[type="file"], input[type="file"]::file-selector-button  {
+  font-size: 2rem;
+  padding: 0.5rem 1rem;
+  border-radius: 1rem;
+}
+
+input.submit {
+  background: linear-gradient(#fc60a8, #f5de0a, #32cbff);
+}
+
+input[type="file"]::file-selector-button {
+  margin: 0 1rem 0 0;
+}
+
+h2.or {
+  margin: 1rem 0;
 }
